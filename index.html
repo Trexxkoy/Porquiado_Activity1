@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trexx F. Porquiado | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="nav-container">
+            <img src="xxert.jpg" alt="Trexx Portfolio Logo" class="logo-img">
+            <ul class="nav-links">
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contacts</a></li>
+            </ul>
+        </div>
+
+    </nav>
+
+    <header>
+        <section id="profile" class="container">
+            <div class="container">
+                <h1 class="name"> Trexx Porquiado </h1>
+                <h2 class="subtitle">DIT-3B</h2>
+                <img src="xxert.jpg" alt="Harold" class="profile-pic">
+            </div>
+
+    </header>
+
+    
+    <section id="about" class="container">
+        <h2>About Me</h2>
+        <p class="bio">
+         I am a motivated IT student with a strong passion for crafting user-friendly and aesthetically pleasing websites. My core focus is on front-end web development, utilizing my skills in HTML, CSS, and JavaScript to build responsive and engaging digital experiences. I enjoy the process of turning design concepts into functional and interactive web pages.
+
+
+        </p>
+        <p class="goals">
+            <strong>Goals:</strong> Goals: To master modern JavaScript frameworks like React or Vue.js and secure a role as a professional Front-End Developer, creating high-quality, impactful web applications.
+        </p>
+        </p>
+    </section>
+    <section id="skills" class="container">
+        <h2>My Skills</h2>
+        <article class="skill-category">
+            <h3>Frontend Development</h3>
+
+            <div class="skill">
+                <span>HTML</span>
+                <div class="progress-bar">
+                    <div class="fill" style="width: 75%">75%</div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <span>CSS</span>
+                <div class="progress-bar">
+                    <div class="fill" style="width: 78%">78%</div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <span>JavaScript</span>
+                <div class="progress-bar">
+                    <div class="fill" style="width: 77%">77%</div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <span>Node.js</span>
+                <div class="progress-bar">
+                    <div class="fill" style="width: 73%">73%</div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <span>Express.js</span>
+                <div class="progress-bar">
+                    <div class="fill" style="width: 75%">75%</div>
+                </div>
+            </div>
+
+            <p>
+                I have a strong passion for HTML, focusing on creating clean, semantic, and well-structured web
+                pages that ensure accessibility and maintainability. My approach emphasizes industry best
+                practices to produce code that is both efficient and easy to understand.
+            </p>
+           
+
+          
+       
+        </article>
+    </section>
+
+
+    <blockquote class="dev-quote">
+        "Great web design without functionality is like a sports car with no engine."
+    </blockquote>
+    
+
+    
+    <section id="contact" class="container">
+        <h2>Contact Me</h2>
+        <h3> Mobile Number: +63 993 137 3343</h3>
+
+        <div class="contact-links">
+            <a href="https://www.facebook.com/trex.porquiado.5" target="_blank">ⓕ Facebook</a>
+            <a href="https://trexxp67@gmail.com/" target="_blank">📩 Email</a>
+            <a href="https://github.com/Trexxkoy" target="_blank">💻 GitHub</a>
+            <a href="https://linkedin.com/in/YourLinkedIn" target="_blank">🔗 LinkedIn</a>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2025 Harold N. Pascual. All Rights Reserved.</p>
+    </footer>
+    <script>
+        const sections = document.querySelectorAll("section");
+        const navLinks = document.querySelectorAll(".nav-links a");
+
+        window.addEventListener("scroll", () => {
+            let current = "";
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 60; 
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+                    current = section.getAttribute("id");
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove("active");
+                if (link.getAttribute("href") === `#${current}`) {
+                    link.classList.add("active");
+                }
+            });
+        });
+    </script>
+    <script>
+        window.addEventListener("scroll", function () {
+            const nav = document.querySelector("nav");
+            const profileSection = document.querySelector("header");
+
+            if (window.scrollY > profileSection.offsetHeight - 50) {
+                nav.classList.add("transparent");
+            } else {
+                nav.classList.remove("transparent");
+            }
+        });
+    </script>
+
+</body>
+
+</html>
+
+
+
